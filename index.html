@@ -1,0 +1,2136 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- Primary Meta Tags -->
+  <title>Ahmed Elsaeed | Junior Data Analyst Portfolio — Power BI, Excel & Python</title>
+  <meta name="title" content="Ahmed Elsaeed | Junior Data Analyst Portfolio">
+  <meta name="description" content="Portfolio of Ahmed Elsaeed, Junior Data Analyst specializing in Power BI, Excel, Python, EDA, Star Schema Data Modeling, and Machine Learning. Turning raw data into actionable business insights.">
+  <meta name="keywords" content="Ahmed Elsaeed, Data Analyst, Junior Data Analyst, Power BI, DAX, Excel, Python, Pandas, Data Visualization, Business Intelligence, Machine Learning, Portfolio">
+  <meta name="author" content="Ahmed Elsaeed">
+  <meta name="theme-color" content="#0a0f1d">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ahmed Elsaeed | Junior Data Analyst Portfolio">
+  <meta property="og:description" content="Turning Raw Data into Actionable Business Insights. Explore interactive Power BI dashboards, Excel analytics, and predictive machine learning models.">
+
+  <!-- Google Fonts (Plus Jakarta Sans & JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 (Free CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="ambient-blob-1"></div>
+    <div class="ambient-blob-2"></div>
+    <div class="ambient-blob-3"></div>
+  </div>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       1. NAVIGATION BAR
+       ═════════════════════════════════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#home" class="nav-brand" aria-label="Ahmed Elsaeed Portfolio Home">
+        <div class="brand-icon-wrap">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <div class="nav-brand-text">
+          <span class="brand-name">Ahmed Elsaeed</span>
+          <span class="brand-role">Junior Data Analyst</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#training" class="nav-link">Training</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Nav Actions (Theme Toggle & Mobile Menu) -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light and dark mode" title="Switch Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <button id="mobile-nav-toggle" class="mobile-nav-toggle" aria-label="Open mobile navigation menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer Overlay -->
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+
+  <!-- Mobile Drawer Menu -->
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation Drawer">
+    <div class="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link active"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#about" class="mobile-nav-link"><i class="fa-solid fa-user"></i> About Me</a>
+      <a href="#skills" class="mobile-nav-link"><i class="fa-solid fa-cubes"></i> Technical Skills</a>
+      <a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-chart-pie"></i> Projects Showcase</a>
+      <a href="#training" class="mobile-nav-link"><i class="fa-solid fa-graduation-cap"></i> Training</a>
+      <a href="#services" class="mobile-nav-link"><i class="fa-solid fa-briefcase"></i> Services</a>
+      <a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <a href="#projects" class="btn btn-primary btn-sm"><i class="fa-solid fa-eye"></i> View Projects</a>
+      <button class="btn btn-secondary btn-sm download-cv-btn"><i class="fa-solid fa-file-arrow-down"></i> View & Print Resume</button>
+    </div>
+  </aside>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       2. HERO SECTION
+       ═════════════════════════════════════════════════════════════════════ -->
+  <section class="section hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Left Column: Hero Text Content -->
+        <div class="hero-content">
+          <div class="hero-status-pill fade-up">
+            <span class="status-dot-pulse"></span>
+            <span>Available for Junior Data Analyst Roles</span>
+          </div>
+
+          <h1 class="hero-title fade-up">
+            Ahmed <span class="gradient-text">Elsaeed</span>
+          </h1>
+
+          <h2 class="hero-role fade-up">
+            Junior Data Analyst
+          </h2>
+
+          <div class="hero-tagline fade-up">
+            Turning Raw Data into Actionable Business Insights.
+          </div>
+
+          <div class="hero-actions fade-up">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-chart-simple"></i> View My Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-solid fa-envelope"></i> Contact Me
+            </a>
+            <button class="btn btn-outline download-cv-btn" title="View and Download Ahmed Elsaeed Resume">
+              <i class="fa-solid fa-file-pdf"></i> Download CV
+            </button>
+          </div>
+
+          <div class="hero-socials fade-up">
+            <span class="social-label">Connect:</span>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/ahmed-elsaeed-ai" target="_blank" rel="noopener noreferrer" class="btn-icon" title="LinkedIn Profile" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/Ahmedelsaee" target="_blank" rel="noopener noreferrer" class="btn-icon" title="GitHub Profile" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://wa.me/201026378471" target="_blank" rel="noopener noreferrer" class="btn-icon" title="Chat on WhatsApp" aria-label="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+              <a href="mailto:aelsaeed043@gmail.com" class="btn-icon" title="Send Email" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a href="tel:+201026378471" class="btn-icon" title="Call Phone" aria-label="Phone">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Data Visualization & Dashboard Graphic -->
+        <div class="hero-visual fade-up">
+          <!-- Floating Analytics Badges -->
+          <div class="floating-badge badge-1">
+            <i class="fa-solid fa-database" style="color: var(--accent-cyan);"></i>
+            <span>Star Schema Optimized</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <i class="fa-solid fa-chart-column" style="color: var(--accent-emerald);"></i>
+            <span>99% Predictive Precision</span>
+          </div>
+
+          <!-- Main Executive Dashboard Card Mockup -->
+          <div class="dashboard-card-preview">
+            <!-- Header -->
+            <div class="dashboard-header">
+              <div class="dashboard-title-group">
+                <div class="dashboard-icon">
+                  <i class="fa-solid fa-table-cells-large"></i>
+                </div>
+                <div>
+                  <div class="dashboard-name">Analytics Command Center</div>
+                  <small style="color: var(--text-muted); font-size: 0.72rem;">Live Business Performance Monitor</small>
+                </div>
+              </div>
+              <span class="dashboard-live-tag"><i class="fa-solid fa-circle" style="font-size: 0.5rem; margin-right: 0.3rem;"></i> Live DAX</span>
+            </div>
+
+            <!-- KPI Tiles Grid -->
+            <div class="dashboard-kpi-grid">
+              <div class="kpi-tile">
+                <div class="kpi-tile-label">
+                  <span>Net Revenue Analyzed</span>
+                  <i class="fa-solid fa-dollar-sign"></i>
+                </div>
+                <div class="kpi-tile-value">$177M+</div>
+                <div class="kpi-trend positive">
+                  <i class="fa-solid fa-arrow-trend-up"></i> +24.7% YoY Growth
+                </div>
+              </div>
+
+              <div class="kpi-tile">
+                <div class="kpi-tile-label">
+                  <span>Ad Clicks & Orders</span>
+                  <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                <div class="kpi-tile-value">25.62M+</div>
+                <div class="kpi-trend positive">
+                  <i class="fa-solid fa-check-double"></i> 322.80K Conv. • 237K Orders
+                </div>
+              </div>
+
+              <div class="kpi-tile">
+                <div class="kpi-tile-label">
+                  <span>Inventory Analyzed</span>
+                  <i class="fa-solid fa-boxes-stacked"></i>
+                </div>
+                <div class="kpi-tile-value">$50M</div>
+                <div class="kpi-trend info">
+                  <i class="fa-solid fa-triangle-exclamation"></i> $10M Expiry Risk
+                </div>
+              </div>
+
+              <div class="kpi-tile">
+                <div class="kpi-tile-label">
+                  <span>Time Series R²</span>
+                  <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div class="kpi-tile-value">0.95</div>
+                <div class="kpi-trend positive">
+                  <i class="fa-solid fa-bolt"></i> 145K Energy Records
+                </div>
+              </div>
+            </div>
+
+            <!-- Analytical Chart Preview (Vector SVG) -->
+            <div class="dashboard-chart-preview">
+              <div class="chart-header">
+                <span class="chart-title">Revenue & Margin Trajectory (DAX Measures)</span>
+                <div class="chart-legend">
+                  <div class="legend-item"><span class="legend-dot" style="background: var(--accent-cyan);"></span> Revenue</div>
+                  <div class="legend-item"><span class="legend-dot" style="background: var(--accent-emerald);"></span> Margin (43%)</div>
+                </div>
+              </div>
+
+              <svg viewBox="0 0 460 110" class="project-svg-visual" preserveAspectRatio="none">
+                <!-- Grid Lines -->
+                <line x1="10" y1="20" x2="450" y2="20" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
+                <line x1="10" y1="55" x2="450" y2="55" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
+                <line x1="10" y1="90" x2="450" y2="90" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
+
+                <!-- Gradient definitions -->
+                <defs>
+                  <linearGradient id="chartGrad1" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35"/>
+                    <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.0"/>
+                  </linearGradient>
+                  <linearGradient id="chartGrad2" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#10b981" stop-opacity="0.3"/>
+                    <stop offset="100%" stop-color="#10b981" stop-opacity="0.0"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- Area Fill 1 -->
+                <polygon points="10,95 50,75 100,82 150,60 210,68 270,45 330,52 390,25 450,15 450,95" fill="url(#chartGrad1)" />
+                <!-- Path Line 1 (Revenue) -->
+                <polyline points="10,95 50,75 100,82 150,60 210,68 270,45 330,52 390,25 450,15" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- Area Fill 2 -->
+                <polygon points="10,95 50,85 100,88 150,72 210,78 270,58 330,64 390,40 450,30 450,95" fill="url(#chartGrad2)" />
+                <!-- Path Line 2 (Margin) -->
+                <polyline points="10,95 50,85 100,88 150,72 210,78 270,58 330,64 390,40 450,30" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- Data point dots -->
+                <circle cx="150" cy="60" r="4" fill="#06b6d4" stroke="#ffffff" stroke-width="1.5"/>
+                <circle cx="270" cy="45" r="4" fill="#06b6d4" stroke="#ffffff" stroke-width="1.5"/>
+                <circle cx="450" cy="15" r="4" fill="#06b6d4" stroke="#ffffff" stroke-width="1.5"/>
+                <circle cx="450" cy="30" r="3.5" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+              </svg>
+            </div>
+
+            <!-- Analytical Pipeline Bar -->
+            <div class="dashboard-pipeline-bar">
+              <span class="pipeline-step"><i class="fa-solid fa-broom"></i> Clean</span>
+              <span>→</span>
+              <span class="pipeline-step"><i class="fa-solid fa-sitemap"></i> Model</span>
+              <span>→</span>
+              <span class="pipeline-step"><i class="fa-solid fa-chart-pie"></i> Visualize</span>
+              <span>→</span>
+              <span class="pipeline-step"><i class="fa-solid fa-lightbulb"></i> Insights</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       QUICK METRICS STRIP
+       ═════════════════════════════════════════════ -->
+  <section class="metrics-strip" aria-label="Key Performance Indicators">
+    <div class="container">
+      <div class="metrics-grid">
+        
+        <div class="metric-card fade-up">
+          <div class="metric-icon-box cyan">
+            <i class="fa-solid fa-folder-closed"></i>
+          </div>
+          <div class="metric-info">
+            <div class="metric-number metric-counter" data-target="9" data-prefix="" data-suffix="+">0</div>
+            <div class="metric-label">End-to-End Analytics Projects</div>
+          </div>
+        </div>
+
+        <div class="metric-card fade-up">
+          <div class="metric-icon-box blue">
+            <i class="fa-solid fa-sack-dollar"></i>
+          </div>
+          <div class="metric-info">
+            <div class="metric-number metric-counter" data-target="177" data-prefix="$" data-suffix="M+">0</div>
+            <div class="metric-label">Business Revenue Analyzed</div>
+          </div>
+        </div>
+
+        <div class="metric-card fade-up">
+          <div class="metric-icon-box emerald">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <div class="metric-info">
+            <div class="metric-number metric-counter" data-target="25" data-prefix="" data-suffix="M+">0</div>
+            <div class="metric-label">Ad Clicks & Records Analyzed</div>
+          </div>
+        </div>
+
+        <div class="metric-card fade-up">
+          <div class="metric-icon-box purple">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="metric-info">
+            <div class="metric-number metric-counter" data-target="85.08" data-decimals="2" data-suffix="%">0</div>
+            <div class="metric-label">CS Graduation Grade (Excellent)</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       3. ABOUT ME SECTION
+       ═════════════════════════════════════════════════════════════════════ -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-badge"><i class="fa-solid fa-user-astronaut"></i> Professional Profile</span>
+        <h2 class="section-title">About <span class="gradient-text">Ahmed Elsaeed</span></h2>
+        <p class="section-subtitle">Bridging computer science fundamentals with practical business intelligence and analytical storytelling.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Visual Profile Photo Card with Animation -->
+        <div class="about-visual fade-up">
+          <div class="about-photo-card">
+            <!-- Animated Glowing Gradient Aura Ring -->
+            <div class="photo-glow-aura" aria-hidden="true"></div>
+
+            <!-- Floating Status Badge -->
+            <div class="photo-floating-pill badge-status">
+              <span class="status-pulse-dot"></span>
+              <span>Junior Data Analyst</span>
+            </div>
+
+            <!-- Floating Analytics Badge -->
+            <div class="photo-floating-pill badge-analytics">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Power BI & Python</span>
+            </div>
+
+            <!-- Image Frame -->
+            <div class="photo-img-wrapper">
+              <img src="assets/images/ahmed-elsaeed.jpg" alt="Ahmed Elsaeed Mahmoud — Junior Data Analyst" class="about-photo-img" loading="lazy">
+              <!-- Overlay Caption -->
+              <div class="photo-overlay-caption">
+                <div class="caption-name">Ahmed Elsaeed Mahmoud</div>
+                <div class="caption-title">Data Analyst • Turning Raw Data into Insights</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Text Content -->
+        <div class="about-text fade-up">
+          <p>
+            I am a Computer Science graduate with a strong interest in Data Analytics, Business Intelligence, and Machine Learning. I have hands-on experience working with real-world datasets, performing data cleaning, exploratory data analysis, data modeling, and developing interactive dashboards using Power BI and Excel.
+          </p>
+
+          <p>
+            My technical toolkit includes Python, Pandas, NumPy, Power BI, DAX, Power Query, and advanced Excel features. Through practical projects, I have developed the ability to analyze complex datasets, identify meaningful patterns, track business KPIs, and translate analytical findings into actionable recommendations.
+          </p>
+
+          <p>
+            In addition to data analytics, I have a background in Machine Learning, including predictive modeling, model evaluation, and deployment using Flask and Streamlit.
+          </p>
+
+          <p>
+            I am passionate about continuous learning, problem-solving, and using data to support better business decisions.
+          </p>
+
+          <div class="about-values-grid">
+            <div class="value-card">
+              <div class="value-card-header">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>KPI-Driven Analysis</span>
+              </div>
+              <p>Translating ambiguous business challenges into clear metrics and executive dashboards.</p>
+            </div>
+
+            <div class="value-card">
+              <div class="value-card-header">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Data Integrity First</span>
+              </div>
+              <p>Rigorous data auditing, cross-table validation, and star schema optimization.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       4. EDUCATION SECTION
+       ═════════════════════════════════════════════ -->
+  <section class="section education-section" id="education" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-badge"><i class="fa-solid fa-school"></i> Academic Background</span>
+        <h2 class="section-title">Formal <span class="gradient-text">Education</span></h2>
+        <p class="section-subtitle">Rigorous computer science foundation empowering algorithmic problem solving and data analysis.</p>
+      </div>
+
+      <div class="education-showcase fade-up">
+        <div class="edu-card-featured">
+          <div class="edu-header">
+            <div class="edu-title-group">
+              <div class="edu-icon-badge">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <div>
+                <h3 class="edu-degree">Bachelor of Computer Science</h3>
+                <div class="edu-institution">Misr Higher Institute for Commerce & Computers</div>
+              </div>
+            </div>
+            <div class="edu-period-badge">
+              <i class="fa-regular fa-calendar-check"></i> 2021 – 2025
+            </div>
+          </div>
+
+          <div class="edu-grade-banner">
+            <div class="grade-label">
+              <i class="fa-solid fa-award"></i>
+              <span>Graduation Cumulative Grade:</span>
+            </div>
+            <div class="grade-badge-score">85.08% — Excellent</div>
+          </div>
+
+          <div class="edu-coursework">
+            <div class="coursework-title">
+              <i class="fa-solid fa-book-bookmark"></i> Relevant Core Coursework:
+            </div>
+            <div class="coursework-tags">
+              <span class="course-tag"><i class="fa-solid fa-code"></i> Data Structures & Algorithms</span>
+              <span class="course-tag"><i class="fa-brands fa-python"></i> Python Programming</span>
+              <span class="course-tag"><i class="fa-solid fa-terminal"></i> C++ Programming</span>
+              <span class="course-tag"><i class="fa-brands fa-php"></i> PHP Programming</span>
+              <span class="course-tag"><i class="fa-solid fa-brain"></i> Machine Learning</span>
+              <span class="course-tag"><i class="fa-solid fa-calculator"></i> Mathematics</span>
+              <span class="course-tag"><i class="fa-solid fa-atom"></i> Physics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       5. TECHNICAL SKILLS SECTION
+       ═════════════════════════════════════════════ -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-badge"><i class="fa-solid fa-sliders"></i> Core Competencies</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Categorized analytical toolkit honed through practical real-world datasets and projects.</p>
+      </div>
+
+      <div class="skills-grid">
+        
+        <!-- Category 1: Programming & Data Manipulation -->
+        <div class="skill-category-card fade-up">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon python">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <h3 class="skill-cat-title">Programming & Data Manipulation</h3>
+          </div>
+          <div class="skill-items-wrap">
+            <span class="skill-pill"><i class="fa-brands fa-python"></i> Python</span>
+            <span class="skill-pill"><i class="fa-solid fa-table"></i> Pandas</span>
+            <span class="skill-pill"><i class="fa-solid fa-cubes-stacked"></i> NumPy</span>
+            <span class="skill-pill"><i class="fa-solid fa-network-wired"></i> Data Structures</span>
+            <span class="skill-pill"><i class="fa-solid fa-shapes"></i> Object-Oriented Programming (OOP)</span>
+          </div>
+        </div>
+
+        <!-- Category 2: Data Analytics -->
+        <div class="skill-category-card fade-up">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon analytics">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+            </div>
+            <h3 class="skill-cat-title">Data Analytics & Preparation</h3>
+          </div>
+          <div class="skill-items-wrap">
+            <span class="skill-pill"><i class="fa-solid fa-broom"></i> Data Cleaning</span>
+            <span class="skill-pill"><i class="fa-solid fa-filter"></i> Data Preparation</span>
+            <span class="skill-pill"><i class="fa-solid fa-chart-line"></i> Exploratory Data Analysis (EDA)</span>
+            <span class="skill-pill"><i class="fa-solid fa-square-root-variable"></i> Statistical Analysis</span>
+            <span class="skill-pill"><i class="fa-solid fa-check-double"></i> Data Validation</span>
+            <span class="skill-pill"><i class="fa-solid fa-gears"></i> Feature Engineering</span>
+            <span class="skill-pill"><i class="fa-solid fa-lightbulb"></i> Business Insights Generation</span>
+          </div>
+        </div>
+
+        <!-- Category 3: Business Intelligence & Visualization -->
+        <div class="skill-category-card fade-up">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon bi">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <h3 class="skill-cat-title">Business Intelligence & Visualization</h3>
+          </div>
+          <div class="skill-items-wrap">
+            <span class="skill-pill"><i class="fa-solid fa-chart-column"></i> Power BI</span>
+            <span class="skill-pill"><i class="fa-solid fa-calculator"></i> DAX Measures</span>
+            <span class="skill-pill"><i class="fa-solid fa-database"></i> Power Query</span>
+            <span class="skill-pill"><i class="fa-solid fa-sitemap"></i> Data Modeling</span>
+            <span class="skill-pill"><i class="fa-solid fa-star"></i> Star Schema Design</span>
+            <span class="skill-pill"><i class="fa-solid fa-file-excel"></i> Microsoft Excel</span>
+            <span class="skill-pill"><i class="fa-solid fa-table-cells"></i> Pivot Tables</span>
+            <span class="skill-pill"><i class="fa-solid fa-layer-group"></i> Power Pivot</span>
+            <span class="skill-pill"><i class="fa-solid fa-chart-simple"></i> Pivot Charts</span>
+            <span class="skill-pill"><i class="fa-solid fa-filter"></i> Slicers</span>
+            <span class="skill-pill"><i class="fa-solid fa-function"></i> Advanced Excel Formulas</span>
+            <span class="skill-pill"><i class="fa-solid fa-chart-area"></i> Matplotlib</span>
+            <span class="skill-pill"><i class="fa-solid fa-wave-square"></i> Seaborn</span>
+          </div>
+        </div>
+
+        <!-- Category 4: Machine Learning -->
+        <div class="skill-category-card fade-up">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon ml">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h3 class="skill-cat-title">Machine Learning & Modeling</h3>
+          </div>
+          <div class="skill-items-wrap">
+            <span class="skill-pill"><i class="fa-solid fa-chart-line"></i> Regression</span>
+            <span class="skill-pill"><i class="fa-solid fa-tags"></i> Classification</span>
+            <span class="skill-pill"><i class="fa-solid fa-circle-nodes"></i> Clustering</span>
+            <span class="skill-pill"><i class="fa-solid fa-tree"></i> Random Forest</span>
+            <span class="skill-pill"><i class="fa-solid fa-bolt"></i> XGBoost</span>
+            <span class="skill-pill"><i class="fa-solid fa-dumbbell"></i> Model Training</span>
+            <span class="skill-pill"><i class="fa-solid fa-vial-circle-check"></i> Model Validation</span>
+            <span class="skill-pill"><i class="fa-solid fa-bullseye"></i> Model Evaluation</span>
+          </div>
+        </div>
+
+        <!-- Category 5: Deployment & Development Tools -->
+        <div class="skill-category-card fade-up">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon tools">
+              <i class="fa-solid fa-toolbox"></i>
+            </div>
+            <h3 class="skill-cat-title">Deployment & Productivity Tools</h3>
+          </div>
+          <div class="skill-items-wrap">
+            <span class="skill-pill"><i class="fa-solid fa-server"></i> Databricks</span>
+            <span class="skill-pill"><i class="fa-solid fa-flask"></i> Flask</span>
+            <span class="skill-pill"><i class="fa-solid fa-display"></i> Streamlit</span>
+            <span class="skill-pill"><i class="fa-solid fa-bars-progress"></i> MLflow</span>
+            <span class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git</span>
+            <span class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       6. PROJECTS SHOWCASE SECTION
+       ═════════════════════════════════════════════ -->
+  <section class="section projects-section" id="projects" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-badge"><i class="fa-solid fa-briefcase"></i> Portfolio Showcase</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Analytics Projects</span></h2>
+        <p class="section-subtitle">Real-world data modeling, interactive Power BI & Excel dashboards, and end-to-end predictive machine learning systems.</p>
+      </div>
+
+      <!-- Project Category Filters -->
+      <div class="project-filters fade-up" role="tablist">
+        <button class="filter-btn active" data-filter="all">All Projects <span class="count">9</span></button>
+        <button class="filter-btn" data-filter="analytics">Data Analytics <span class="count">6</span></button>
+        <button class="filter-btn" data-filter="powerbi">Power BI <span class="count">5</span></button>
+        <button class="filter-btn" data-filter="excel">Excel <span class="count">2</span></button>
+        <button class="filter-btn" data-filter="ml">Machine Learning <span class="count">3</span></button>
+      </div>
+
+      <!-- Projects Grid (All 9 Projects) -->
+      <div class="projects-grid">
+
+        <!-- PROJECT 1: Meridian Health Retail Analytics -->
+        <article class="project-card fade-up" data-category="analytics powerbi excel">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-powerbi">Power BI | Retail & Healthcare</span>
+            
+            <!-- Bespoke Vector SVG Graphic for Meridian Health Retail Analytics -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Pharmacy Health Cross Icon -->
+              <g transform="translate(45, 30)">
+                <rect x="25" y="0" width="20" height="70" fill="#06b6d4" rx="4"/>
+                <rect x="0" y="25" width="70" height="20" fill="#06b6d4" rx="4"/>
+                <circle cx="35" cy="35" r="8" fill="#ffffff"/>
+              </g>
+
+              <!-- Inventory Risk Gauge / Bars -->
+              <g transform="translate(145, 25)">
+                <text x="0" y="16" fill="#94a3b8" font-size="10" font-weight="700">INVENTORY EXPOSURE & PROFITABILITY</text>
+                
+                <!-- Total Inventory -->
+                <rect x="0" y="28" width="160" height="14" fill="#3b82f6" rx="3"/>
+                <text x="168" y="40" fill="#60a5fa" font-size="10" font-weight="bold">$50M Inv</text>
+
+                <!-- Revenue Generated -->
+                <rect x="0" y="48" width="45" height="14" fill="#10b981" rx="3"/>
+                <text x="55" y="60" fill="#34d399" font-size="10" font-weight="bold">$3M Rev</text>
+
+                <!-- Expiry Risk Highlight -->
+                <rect x="0" y="68" width="90" height="14" fill="#f43f5e" rx="3"/>
+                <text x="98" y="80" fill="#fb7185" font-size="10" font-weight="bold">~$10M At Risk</text>
+              </g>
+
+              <!-- Bottom Bar Grid: 12 Store Distribution -->
+              <g transform="translate(30, 130)">
+                <rect x="0" y="0" width="340" height="48" fill="#1e293b" stroke="#334155" rx="5"/>
+                <text x="15" y="20" fill="#06b6d4" font-size="10" font-weight="bold">12 Stores Evaluated</text>
+                <text x="15" y="36" fill="#cbd5e1" font-size="9">6-Page Power BI Suite • Databricks & DAX Modeling</text>
+
+                <!-- Mini Bar chart of stores -->
+                <rect x="230" y="12" width="6" height="24" fill="#06b6d4" rx="1"/>
+                <rect x="240" y="8" width="6" height="28" fill="#10b981" rx="1"/>
+                <rect x="250" y="16" width="6" height="20" fill="#f59e0b" rx="1"/>
+                <rect x="260" y="10" width="6" height="26" fill="#06b6d4" rx="1"/>
+                <rect x="270" y="6" width="6" height="30" fill="#10b981" rx="1"/>
+                <rect x="280" y="14" width="6" height="22" fill="#8b5cf6" rx="1"/>
+                <rect x="290" y="11" width="6" height="25" fill="#06b6d4" rx="1"/>
+                <rect x="300" y="7" width="6" height="29" fill="#10b981" rx="1"/>
+                <rect x="310" y="18" width="6" height="18" fill="#f43f5e" rx="1"/>
+                <rect x="320" y="9" width="6" height="27" fill="#06b6d4" rx="1"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Meridian Health Retail Analytics</h3>
+            <p class="project-desc">
+              Developed a 6-page interactive Power BI dashboard using advanced data modeling and DAX to analyze store profitability, inventory exposure, operational efficiency, customer segments, and payment channels across 12 pharmacy retail stores.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">Stores: <span>12 Stores</span></span>
+                <span class="metric-kpi-pill">Inventory Assessed: <span>$50M</span></span>
+                <span class="metric-kpi-pill">Revenue: <span>$3M</span></span>
+                <span class="metric-kpi-pill">Expiry Risk: <span>~$10M</span></span>
+                <span class="metric-kpi-pill">Pages: <span>6 Dashboards</span></span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Developed a 6-page Power BI dashboard using data modeling and DAX to analyze profitability, inventory, efficiency, segments, and payments.</li>
+                <li>Cleaned and validated pharmacy retail datasets using Excel and Python (Pandas) across sales, inventory, prescriptions, staffing, and suppliers.</li>
+                <li>Evaluated profitability across 12 stores, analyzing product category performance, discount effectiveness, and customer purchasing patterns.</li>
+                <li>Assessed approximately $50M in inventory against $3M in revenue, identifying nearly $10M in inventory value at risk of expiry.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">DAX</span>
+              <span class="tech-tag">Python (Pandas)</span>
+              <span class="tech-tag">Databricks</span>
+              <span class="tech-tag">Excel</span>
+              <span class="tech-tag">Data Cleaning</span>
+              <span class="tech-tag">Data Modeling</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/Meridian-Health-Retail-Group">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/Meridian-Health-Retail-Group" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View Meridian Health Retail Group on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: E-Commerce Sales Analysis -->
+        <article class="project-card fade-up" data-category="analytics powerbi">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-powerbi">Power BI | Business Analytics</span>
+            
+            <!-- Bespoke Vector SVG Graphic for 6-Dashboard E-Commerce Suite -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Mini 6 Dashboard Grid -->
+              <g transform="translate(40, 25)">
+                <!-- Dash 1 -->
+                <rect x="0" y="0" width="95" height="65" fill="#1e293b" stroke="#06b6d4" rx="4"/>
+                <text x="47" y="28" fill="#38bdf8" font-size="8" font-weight="bold" text-anchor="middle">SALES & REV</text>
+                <text x="47" y="45" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">$177M</text>
+
+                <!-- Dash 2 -->
+                <rect x="110" y="0" width="95" height="65" fill="#1e293b" stroke="#10b981" rx="4"/>
+                <text x="157" y="28" fill="#34d399" font-size="8" font-weight="bold" text-anchor="middle">PROFITABILITY</text>
+                <text x="157" y="45" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">43% ($76M)</text>
+
+                <!-- Dash 3 -->
+                <rect x="220" y="0" width="95" height="65" fill="#1e293b" stroke="#f59e0b" rx="4"/>
+                <text x="267" y="28" fill="#fbbf24" font-size="8" font-weight="bold" text-anchor="middle">GROWTH YOY</text>
+                <text x="267" y="45" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">+24.70%</text>
+
+                <!-- Dash 4 -->
+                <rect x="0" y="80" width="95" height="65" fill="#1e293b" stroke="#8b5cf6" rx="4"/>
+                <text x="47" y="108" fill="#c084fc" font-size="8" font-weight="bold" text-anchor="middle">CUSTOMERS</text>
+                <text x="47" y="125" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">25K Users</text>
+
+                <!-- Dash 5 -->
+                <rect x="110" y="80" width="95" height="65" fill="#1e293b" stroke="#3b82f6" rx="4"/>
+                <text x="157" y="108" fill="#60a5fa" font-size="8" font-weight="bold" text-anchor="middle">LOGISTICS</text>
+                <text x="157" y="125" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">63% On-Time</text>
+
+                <!-- Dash 6 -->
+                <rect x="220" y="80" width="95" height="65" fill="#1e293b" stroke="#ec4899" rx="4"/>
+                <text x="267" y="108" fill="#f472b6" font-size="8" font-weight="bold" text-anchor="middle">CAMPAIGNS</text>
+                <text x="267" y="125" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">Organic Top</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">E-Commerce Sales Analysis</h3>
+            <p class="project-desc">
+              Created a comprehensive E-Commerce Analytics suite using Power BI, connecting a relational data model of Orders, Order Items, Returns, Customers, and Products across 138K orders and 25K customers.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">Net Sales: <span>$177M</span></span>
+                <span class="metric-kpi-pill">Profit: <span>$76M</span></span>
+                <span class="metric-kpi-pill">Margin: <span>43%</span></span>
+                <span class="metric-kpi-pill">Units: <span>776K</span></span>
+                <span class="metric-kpi-pill">YoY Growth: <span>24.70%</span></span>
+                <span class="metric-kpi-pill">On-Time: <span>63%</span></span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Connected relational data model of Orders, Order Items, Returns, Customers, and Products across 138K orders and 25K customers.</li>
+                <li>Quantified $177M Net Sales, $76M Profit (43% Margin), 776K Units Sold, and 24.70% YoY Sales Growth across multiple regions and currencies.</li>
+                <li>Designed 6 interactive dashboards covering Sales & Revenue, Loyalty, Products, Profitability, Marketing ROI, and Logistics.</li>
+                <li>Delivered actionable insights on delivery performance (63% on-time), top marketing channels (Organic Search), and return patterns.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">DAX</span>
+              <span class="tech-tag">Power Query</span>
+              <span class="tech-tag">Data Modeling</span>
+              <span class="tech-tag">Excel</span>
+              <span class="tech-tag">Data Visualization</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/E-Commerce-Sales-Analytics-Dataset">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/E-Commerce-Sales-Analytics-Dataset" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View E-Commerce Sales Analytics on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 3: Olist E-Commerce Analytics Dashboard -->
+        <article class="project-card fade-up" data-category="analytics powerbi">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-powerbi">Power BI | Business Intelligence</span>
+            
+            <!-- Bespoke Vector SVG Graphic for Olist Dashboard -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Star Schema Nodes -->
+              <circle cx="200" cy="90" r="32" fill="#1e293b" stroke="#06b6d4" stroke-width="2.5"/>
+              <text x="200" y="88" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">FACT_ORDERS</text>
+              <text x="200" y="102" fill="#38bdf8" font-size="9" text-anchor="middle">99K Rows</text>
+              
+              <!-- Relational Dimension Nodes -->
+              <line x1="200" y1="58" x2="110" y2="40" stroke="#06b6d4" stroke-dasharray="3 3"/>
+              <circle cx="110" cy="40" r="20" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="110" y="44" fill="#cbd5e1" font-size="8" text-anchor="middle">Customers</text>
+
+              <line x1="200" y1="58" x2="290" y2="40" stroke="#06b6d4" stroke-dasharray="3 3"/>
+              <circle cx="290" cy="40" r="20" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="290" y="44" fill="#cbd5e1" font-size="8" text-anchor="middle">Products</text>
+
+              <line x1="175" y1="110" x2="90" y2="150" stroke="#06b6d4" stroke-dasharray="3 3"/>
+              <circle cx="90" cy="150" r="20" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+              <text x="90" y="154" fill="#cbd5e1" font-size="8" text-anchor="middle">Payments</text>
+
+              <line x1="225" y1="110" x2="310" y2="150" stroke="#06b6d4" stroke-dasharray="3 3"/>
+              <circle cx="310" cy="150" r="20" fill="#1e293b" stroke="#6366f1" stroke-width="1.5"/>
+              <text x="310" y="154" fill="#cbd5e1" font-size="8" text-anchor="middle">Geo/Date</text>
+
+              <!-- Delivery Performance Spark Bars -->
+              <rect x="150" y="155" width="14" height="25" fill="#06b6d4" rx="2"/>
+              <rect x="170" y="145" width="14" height="35" fill="#3b82f6" rx="2"/>
+              <rect x="190" y="135" width="14" height="45" fill="#10b981" rx="2"/>
+              <rect x="210" y="148" width="14" height="32" fill="#06b6d4" rx="2"/>
+              <rect x="230" y="140" width="14" height="40" fill="#8b5cf6" rx="2"/>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Olist E-Commerce Analytics Dashboard</h3>
+            <p class="project-desc">
+              Designed and developed a comprehensive 3-page interactive Power BI dashboard using Olist's Brazilian E-Commerce dataset, analyzing 99K orders from 2016 to 2018 across the complete order lifecycle.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">Revenue: <span>$16M</span></span>
+                <span class="metric-kpi-pill">Orders: <span>99K</span></span>
+                <span class="metric-kpi-pill">Avg Order Value</span>
+                <span class="metric-kpi-pill">Late Delivery Rate</span>
+                <span class="metric-kpi-pill">Review Score</span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Built a star-schema data model connecting 9 relational tables.</li>
+                <li>Resolved complex many-to-many geolocation relationships.</li>
+                <li>Created dedicated Date Table and optimized customer-level calculations.</li>
+                <li>Developed dynamic DAX measures for business performance monitoring.</li>
+                <li>Audited and cleaned data quality in Power Query; analyzed delivery, satisfaction, and revenue distribution.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">Power Query</span>
+              <span class="tech-tag">DAX</span>
+              <span class="tech-tag">Data Modeling</span>
+              <span class="tech-tag">Star Schema Design</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/Olist-Data-Sales-Performance">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/Olist-Data-Sales-Performance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View Olist Sales Performance on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 4: Digital Marketing Campaign Performance Analysis -->
+        <article class="project-card fade-up" data-category="analytics powerbi">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-powerbi">Power BI | Marketing Analytics</span>
+            
+            <!-- Bespoke Vector SVG Graphic for Digital Marketing Campaign Performance Analysis -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Left KPI Cards -->
+              <g transform="translate(22, 24)">
+                <rect x="0" y="0" width="158" height="44" fill="#1e293b" stroke="#06b6d4" stroke-width="1.2" rx="5"/>
+                <text x="12" y="17" fill="#94a3b8" font-size="8.5" font-weight="600">AD SPEND</text>
+                <text x="12" y="34" fill="#38bdf8" font-size="14" font-weight="bold">$12.63M</text>
+
+                <rect x="0" y="53" width="158" height="44" fill="#1e293b" stroke="#10b981" stroke-width="1.2" rx="5"/>
+                <text x="12" y="70" fill="#94a3b8" font-size="8.5" font-weight="600">SALES REVENUE</text>
+                <text x="12" y="87" fill="#34d399" font-size="14" font-weight="bold">$10.33M</text>
+
+                <rect x="0" y="106" width="158" height="46" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2" rx="5"/>
+                <text x="12" y="123" fill="#94a3b8" font-size="8.5" font-weight="600">CLICKS & CONVERSIONS</text>
+                <text x="12" y="140" fill="#f8fafc" font-size="11.5" font-weight="bold">25.62M / 322.80K</text>
+              </g>
+
+              <!-- Right Funnel & Coverage Breakdown -->
+              <g transform="translate(196, 24)">
+                <text x="0" y="12" fill="#94a3b8" font-size="9" font-weight="700">3-STAGE MARKETING FUNNEL</text>
+
+                <!-- Funnel Stage 1 -->
+                <rect x="0" y="22" width="182" height="22" fill="#06b6d4" opacity="0.22" stroke="#06b6d4" rx="4"/>
+                <text x="91" y="36" fill="#38bdf8" font-size="9" font-weight="bold" text-anchor="middle">Awareness • 6 Platforms</text>
+
+                <!-- Funnel Stage 2 -->
+                <rect x="14" y="50" width="154" height="22" fill="#3b82f6" opacity="0.24" stroke="#3b82f6" rx="4"/>
+                <text x="91" y="64" fill="#60a5fa" font-size="9" font-weight="bold" text-anchor="middle">Consideration • 6 Placements</text>
+
+                <!-- Funnel Stage 3 -->
+                <rect x="28" y="78" width="126" height="22" fill="#10b981" opacity="0.24" stroke="#10b981" rx="4"/>
+                <text x="91" y="92" fill="#34d399" font-size="9" font-weight="bold" text-anchor="middle">Conversion • 322.80K</text>
+
+                <!-- Bottom Coverage Banner -->
+                <rect x="0" y="110" width="182" height="42" fill="#1e293b" stroke="#334155" rx="5"/>
+                <text x="91" y="128" fill="#f8fafc" font-size="9.5" font-weight="bold" text-anchor="middle">12 Countries • 6 Objectives</text>
+                <text x="91" y="143" fill="#cbd5e1" font-size="8.5" text-anchor="middle">4 Seasonal Periods • CPC & Trend KPIs</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Digital Marketing Campaign Performance Analysis</h3>
+            <p class="project-desc">
+              Developed an interactive Power BI dashboard to analyze $12.63M in advertising spend and $10.33M in sales revenue, evaluating 25.62M clicks and 322.80K conversions across platforms, placements, countries, funnel stages, and seasonal periods.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">Ad Spend: <span>$12.63M</span></span>
+                <span class="metric-kpi-pill">Revenue: <span>$10.33M</span></span>
+                <span class="metric-kpi-pill">Clicks: <span>25.62M</span></span>
+                <span class="metric-kpi-pill">Conversions: <span>322.80K</span></span>
+                <span class="metric-kpi-pill">Platforms: <span>6</span></span>
+                <span class="metric-kpi-pill">Countries: <span>12</span></span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Developed an interactive Power BI dashboard to analyze $12.63M in advertising spend and $10.33M in sales revenue, monitoring campaign performance through key marketing KPIs.</li>
+                <li>Analyzed 25.62M clicks and 322.80K conversions, evaluating conversion rates, cost per click (CPC), and advertising effectiveness across multiple campaigns.</li>
+                <li>Compared marketing performance across 6 advertising platforms, 6 ad placements, and 12 countries, identifying differences in spending distribution and campaign performance.</li>
+                <li>Evaluated campaign effectiveness across 3 marketing funnel stages, 6 campaign objectives, and 4 seasonal periods, analyzing audience engagement and conversion patterns.</li>
+                <li>Examined monthly and yearly advertising trends, account types, and campaign timing to identify performance fluctuations and opportunities for more effective marketing budget allocation.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">DAX</span>
+              <span class="tech-tag">Data Modeling</span>
+              <span class="tech-tag">Data Visualization</span>
+              <span class="tech-tag">Marketing Analytics</span>
+              <span class="tech-tag">KPI Analysis</span>
+              <span class="tech-tag">Business Intelligence</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/Marketing-campaign-Performance-Analysis">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/Marketing-campaign-Performance-Analysis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View Digital Marketing Campaign Performance Analysis on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 5: E-Commerce & Marketing Analytics -->
+        <article class="project-card fade-up" data-category="analytics powerbi">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-powerbi">Power BI | E-Commerce &amp; Marketing</span>
+            
+            <!-- Bespoke Vector SVG Graphic for E-Commerce & Marketing Analytics -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Left KPI Summary Stack -->
+              <g transform="translate(22, 24)">
+                <rect x="0" y="0" width="158" height="44" fill="#1e293b" stroke="#10b981" stroke-width="1.2" rx="5"/>
+                <text x="12" y="17" fill="#94a3b8" font-size="8.5" font-weight="600">NET REVENUE</text>
+                <text x="12" y="34" fill="#34d399" font-size="14" font-weight="bold">$8.37M</text>
+
+                <rect x="0" y="53" width="158" height="44" fill="#1e293b" stroke="#06b6d4" stroke-width="1.2" rx="5"/>
+                <text x="12" y="70" fill="#94a3b8" font-size="8.5" font-weight="600">ORDERS &amp; AOV</text>
+                <text x="12" y="87" fill="#38bdf8" font-size="12" font-weight="bold">100K • $86.22</text>
+
+                <rect x="0" y="106" width="158" height="46" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2" rx="5"/>
+                <text x="12" y="123" fill="#94a3b8" font-size="8.5" font-weight="600">ACTIVE CUSTOMERS</text>
+                <text x="12" y="140" fill="#f8fafc" font-size="12" font-weight="bold">64K • 26.41% Conv.</text>
+              </g>
+
+              <!-- Right Funnel & Data Model Insights -->
+              <g transform="translate(196, 24)">
+                <text x="0" y="12" fill="#94a3b8" font-size="9" font-weight="700">PURCHASE FUNNEL &amp; SCHEMA</text>
+
+                <rect x="0" y="22" width="182" height="22" fill="#06b6d4" opacity="0.2" stroke="#06b6d4" rx="4"/>
+                <text x="91" y="36" fill="#38bdf8" font-size="9" font-weight="bold" text-anchor="middle">2M Events + Transactions Fact</text>
+
+                <rect x="0" y="50" width="182" height="22" fill="#f43f5e" opacity="0.2" stroke="#f43f5e" rx="4"/>
+                <text x="91" y="64" fill="#fb7185" font-size="9" font-weight="bold" text-anchor="middle">58.7% Cart Drop-Off Insight</text>
+
+                <rect x="0" y="78" width="182" height="22" fill="#10b981" opacity="0.2" stroke="#10b981" rx="4"/>
+                <text x="91" y="92" fill="#34d399" font-size="9" font-weight="bold" text-anchor="middle">3.03% Refund • Top 10 Brands</text>
+
+                <rect x="0" y="110" width="182" height="42" fill="#1e293b" stroke="#334155" rx="5"/>
+                <text x="91" y="128" fill="#f8fafc" font-size="9.5" font-weight="bold" text-anchor="middle">5-Page Power BI Suite</text>
+                <text x="91" y="143" fill="#cbd5e1" font-size="8.5" text-anchor="middle">Python (Pandas) • SQL Server • DAX</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">E-Commerce &amp; Marketing Analytics</h3>
+            <p class="project-desc">
+              Explored e-commerce and marketing performance in an interactive 5-page Power BI dashboard, connecting a 2,000,000-row Events fact table and a Transactions fact table with Customers, Products, Campaigns, and Calendar dimension tables.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">Net Revenue: <span>$8.37M</span></span>
+                <span class="metric-kpi-pill">Orders: <span>100K</span></span>
+                <span class="metric-kpi-pill">AOV: <span>$86.22</span></span>
+                <span class="metric-kpi-pill">Customers: <span>64K</span></span>
+                <span class="metric-kpi-pill">Conversion: <span>26.41%</span></span>
+                <span class="metric-kpi-pill">Refund Rate: <span>3.03%</span></span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Explored e-commerce and marketing performance in an interactive 5 page Power BI dashboard, connecting a 2,000,000-row Events fact table and a Transactions fact table with Customers, Products, Campaigns, and Calendar dimension tables.</li>
+                <li>Cleaned and validated 5 raw datasets using Python (Pandas), handling missing values, inconsistent text formats, refunds, and non-campaign records, and excluding the 10.1% of transactions missing revenue data from financial metrics.</li>
+                <li>Tracked core metrics including $8.37M net revenue, 100K orders, $86.22 average order value, 64K active customers, 26.41% conversion rate, and 3.03% refund rate across countries, product categories, and acquisition channels.</li>
+                <li>Authored interactive reports comparing results by campaign, channel, objective, target segment, device, traffic source, loyalty tier, and age group; identified the top 10 products and brands by net revenue.</li>
+                <li>Delivered insights into the purchase funnel, campaign performance, and customer behavior, including a 58.7% drop-off after add to cart.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">Data Cleaning</span>
+              <span class="tech-tag">Data Validation</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">Power Query</span>
+              <span class="tech-tag">DAX</span>
+              <span class="tech-tag">Data Modeling</span>
+              <span class="tech-tag">Data Visualization</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/E-Commerce-Marketing-Analytics-Project">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/E-Commerce-Marketing-Analytics-Project" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View E-Commerce &amp; Marketing Analytics on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 6: E-Commerce Sales Performance Dashboard (Excel) -->
+        <article class="project-card fade-up" data-category="analytics excel">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-excel">Excel | Sales Analytics</span>
+            
+            <!-- Bespoke Vector SVG Graphic for Excel Dashboard -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Excel Grid Outline -->
+              <g transform="translate(30, 20)">
+                <!-- Top Ribbon -->
+                <rect x="0" y="0" width="340" height="24" fill="#107c41" rx="3"/>
+                <text x="15" y="16" fill="#ffffff" font-size="10" font-weight="bold">Microsoft Excel — Power Pivot Sales Analysis</text>
+                
+                <!-- Slicer Filter Panel -->
+                <rect x="0" y="32" width="90" height="120" fill="#1e293b" stroke="#334155" rx="3"/>
+                <text x="8" y="47" fill="#10b981" font-size="9" font-weight="bold">SLICERS</text>
+                <rect x="6" y="55" width="78" height="18" fill="#10b981" opacity="0.3" rx="2"/>
+                <text x="10" y="68" fill="#ffffff" font-size="8">Region: West</text>
+                <rect x="6" y="77" width="78" height="18" fill="#334155" rx="2"/>
+                <text x="10" y="90" fill="#94a3b8" font-size="8">Region: East</text>
+                <rect x="6" y="99" width="78" height="18" fill="#334155" rx="2"/>
+                <text x="10" y="112" fill="#94a3b8" font-size="8">Segment: Corp</text>
+
+                <!-- Pivot Chart View -->
+                <rect x="100" y="32" width="240" height="120" fill="#1e293b" stroke="#334155" rx="3"/>
+                <text x="110" y="48" fill="#94a3b8" font-size="9" font-weight="600">SALES & PROFIT BY CATEGORY</text>
+                
+                <!-- Chart Bars -->
+                <rect x="120" y="65" width="20" height="70" fill="#10b981" rx="2"/>
+                <rect x="145" y="85" width="20" height="50" fill="#06b6d4" rx="2"/>
+                <rect x="175" y="60" width="20" height="75" fill="#10b981" rx="2"/>
+                <rect x="200" y="80" width="20" height="55" fill="#06b6d4" rx="2"/>
+                <rect x="230" y="70" width="20" height="65" fill="#10b981" rx="2"/>
+                <rect x="255" y="95" width="20" height="40" fill="#06b6d4" rx="2"/>
+                
+                <text x="310" y="75" fill="#10b981" font-size="9" font-weight="bold">$571K</text>
+                <text x="310" y="90" fill="#94a3b8" font-size="7">Total Sales</text>
+                <text x="310" y="115" fill="#06b6d4" font-size="9" font-weight="bold">$69K</text>
+                <text x="310" y="130" fill="#94a3b8" font-size="7">Total Profit</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">E-Commerce Sales Performance Dashboard</h3>
+            <p class="project-desc">
+              Designed an interactive Excel dashboard to analyze E-Commerce sales performance, profitability, and customer segments through dynamic KPIs, Pivot Tables, Pivot Charts, and Slicers.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">Total Sales: <span>$571K</span></span>
+                <span class="metric-kpi-pill">Total Profit: <span>$69K</span></span>
+                <span class="metric-kpi-pill">Customer Segments</span>
+                <span class="metric-kpi-pill">YoY Regional Growth</span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Performed end-to-end data cleaning, preprocessing, and standardizing.</li>
+                <li>Developed an interactive multi-view dashboard using Power Pivot.</li>
+                <li>Created dynamic KPIs to track sales, profit, quantity, and orders.</li>
+                <li>Analyzed year-over-year performance and regional sales variance.</li>
+                <li>Evaluated product, category, and customer segment performance to identify business growth opportunities.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Microsoft Excel</span>
+              <span class="tech-tag">Power Pivot</span>
+              <span class="tech-tag">Pivot Tables</span>
+              <span class="tech-tag">Pivot Charts</span>
+              <span class="tech-tag">Slicers</span>
+              <span class="tech-tag">Advanced Formulas</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/E-Commerce-Sales-Performance-Dashboard">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/E-Commerce-Sales-Performance-Dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View Excel E-Commerce Sales on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 6: Diabetes Prediction Model and Guidance System (Sugapredict - Graduation Project) -->
+        <article class="project-card fade-up" data-category="ml">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-ml">Machine Learning | Graduation Project</span>
+            
+            <!-- Bespoke Vector SVG Graphic for Diabetes ML & Mistral 7B -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Medical Pulse Line -->
+              <path d="M 20 100 L 90 100 L 110 50 L 130 140 L 150 70 L 170 115 L 185 100 L 240 100" fill="none" stroke="#f43f5e" stroke-width="2.5" stroke-linecap="round"/>
+              
+              <!-- Accuracy Ring -->
+              <circle cx="310" cy="85" r="45" fill="none" stroke="#1e293b" stroke-width="10"/>
+              <circle cx="310" cy="85" r="45" fill="none" stroke="#8b5cf6" stroke-width="10" stroke-dasharray="282" stroke-dashoffset="3" transform="rotate(-90 310 85)"/>
+              <text x="310" y="82" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle">99%</text>
+              <text x="310" y="98" fill="#c084fc" font-size="8" text-anchor="middle">ACCURACY</text>
+
+              <!-- Pill tags on SVG -->
+              <rect x="30" y="135" width="120" height="26" fill="#1e293b" stroke="#334155" rx="4"/>
+              <text x="90" y="152" fill="#cbd5e1" font-size="9" text-anchor="middle">183,000 Records</text>
+
+              <rect x="165" y="135" width="105" height="26" fill="#1e293b" stroke="#8b5cf6" rx="4"/>
+              <text x="217" y="152" fill="#c084fc" font-size="9" font-weight="bold" text-anchor="middle">Mistral 7B LLM</text>
+
+              <rect x="285" y="135" width="95" height="26" fill="#1e293b" stroke="#10b981" rx="4"/>
+              <text x="332" y="152" fill="#34d399" font-size="9" text-anchor="middle">Sugapredict</text>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Diabetes Prediction & Guidance System (Sugapredict)</h3>
+            <p class="project-desc">
+              Graduation Project: Built an end-to-end machine learning system that predicts diabetes risk using approximately 183,000 medical and lifestyle records, integrated with an LLM-powered assistant for personalized health guidance.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business & ML Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">Accuracy: <span>99%</span></span>
+                <span class="metric-kpi-pill">Records: <span>183,000</span></span>
+                <span class="metric-kpi-pill">Algorithm: <span>Random Forest</span></span>
+                <span class="metric-kpi-pill">LLM: <span>Mistral 7B</span></span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Performed advanced medical data preprocessing and feature engineering.</li>
+                <li>Trained and optimized Random Forest classification model achieving 99% accuracy.</li>
+                <li>Developed a Flask API backend and interactive Streamlit frontend for real-time risk assessment.</li>
+                <li>Integrated a Mistral 7B-based assistant to generate personalized health guidance.</li>
+                <li>Designed prompt engineering strategies for context-aware recommendations.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Random Forest</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">Mistral 7B</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/Sugapredict-Graduation-Project-">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/Sugapredict-Graduation-Project-" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View Sugapredict Graduation Project on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 7: Credit Risk Scoring Prediction -->
+        <article class="project-card fade-up" data-category="ml">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-ml">Machine Learning | Financial Analytics</span>
+            
+            <!-- Bespoke Vector SVG Graphic for Credit Risk Scoring -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Gauge Meter for Credit Risk -->
+              <path d="M 120 130 A 70 70 0 0 1 260 130" fill="none" stroke="#1e293b" stroke-width="16" stroke-linecap="round"/>
+              <path d="M 120 130 A 70 70 0 0 1 230 75" fill="none" stroke="url(#gaugeGrad)" stroke-width="16" stroke-linecap="round"/>
+              
+              <defs>
+                <linearGradient id="gaugeGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#10b981"/>
+                  <stop offset="60%" stop-color="#f59e0b"/>
+                  <stop offset="100%" stop-color="#ef4444"/>
+                </linearGradient>
+              </defs>
+
+              <text x="190" y="120" fill="#ffffff" font-size="18" font-weight="bold" text-anchor="middle">71%</text>
+              <text x="190" y="136" fill="#94a3b8" font-size="9" text-anchor="middle">MODEL ACCURACY</text>
+
+              <!-- Credit Decision Pills -->
+              <rect x="50" y="150" width="80" height="24" fill="#10b981" opacity="0.2" rx="4"/>
+              <text x="90" y="166" fill="#34d399" font-size="9" font-weight="bold" text-anchor="middle">Low Risk</text>
+
+              <rect x="150" y="150" width="85" height="24" fill="#f59e0b" opacity="0.2" rx="4"/>
+              <text x="192" y="166" fill="#fbbf24" font-size="9" font-weight="bold" text-anchor="middle">Medium Risk</text>
+
+              <rect x="255" y="150" width="80" height="24" fill="#ef4444" opacity="0.2" rx="4"/>
+              <text x="295" y="166" fill="#f87171" font-size="9" font-weight="bold" text-anchor="middle">High Risk</text>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Credit Risk Scoring Prediction</h3>
+            <p class="project-desc">
+              Developed a machine learning model to evaluate loan applicants' creditworthiness and support data-driven credit risk assessment using approximately 1,000 loan records.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business & ML Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">Accuracy: <span>71%</span></span>
+                <span class="metric-kpi-pill">Dataset: <span>~1,000 Loans</span></span>
+                <span class="metric-kpi-pill">Algorithm: <span>XGBoost</span></span>
+                <span class="metric-kpi-pill">Deployment: <span>Flask & Streamlit</span></span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Performed comprehensive data preprocessing and loan feature engineering.</li>
+                <li>Addressed class imbalance to improve credit default prediction performance.</li>
+                <li>Trained an XGBoost classification model achieving 71% reported accuracy.</li>
+                <li>Evaluated model using Accuracy, Precision, Recall, and Confusion Matrix.</li>
+                <li>Developed Flask API and interactive Streamlit interface for instant credit evaluation.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">XGBoost</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">MLflow</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/Credit-Risk-Scoring">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/Credit-Risk-Scoring" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View Credit Risk Scoring on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 8: Energy Consumption Prediction -->
+        <article class="project-card fade-up" data-category="ml">
+          <div class="project-thumbnail">
+            <span class="project-category-badge badge-ml">Machine Learning | Time Series Forecasting</span>
+            
+            <!-- Bespoke Vector SVG Graphic for Energy Forecasting -->
+            <svg viewBox="0 0 400 200" class="project-svg-visual">
+              <rect width="400" height="200" fill="#0f172a"/>
+              <!-- Time-Series Forecasting Wave Curve -->
+              <path d="M 20 120 Q 60 40 110 90 T 190 70 T 270 120 T 350 50 L 380 70" fill="none" stroke="#06b6d4" stroke-width="2.5"/>
+              <path d="M 270 120 T 350 50 L 380 70" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="4 4"/>
+              
+              <!-- Indicator Pins -->
+              <circle cx="270" cy="120" r="5" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+              <text x="270" y="145" fill="#f59e0b" font-size="9" font-weight="bold" text-anchor="middle">Forecast Horizon</text>
+
+              <!-- Metrics Badges on SVG -->
+              <g transform="translate(35, 140)">
+                <rect x="0" y="0" width="100" height="30" fill="#1e293b" stroke="#06b6d4" rx="4"/>
+                <text x="50" y="20" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="middle">R² Score: 0.95</text>
+
+                <rect x="115" y="0" width="115" height="30" fill="#1e293b" stroke="#334155" rx="4"/>
+                <text x="172" y="20" fill="#cbd5e1" font-size="10" text-anchor="middle">145,366 Records</text>
+
+                <rect x="245" y="0" width="85" height="30" fill="#1e293b" stroke="#10b981" rx="4"/>
+                <text x="287" y="20" fill="#34d399" font-size="10" font-weight="bold" text-anchor="middle">XGBoost</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Energy Consumption Prediction</h3>
+            <p class="project-desc">
+              Developed a machine learning solution to forecast energy consumption using approximately 145,366 historical records, achieving an R² score of approximately 0.95.
+            </p>
+
+            <!-- Key Metrics -->
+            <div class="project-metrics-box">
+              <div class="metrics-box-title">
+                <i class="fa-solid fa-chart-column"></i> Key Business & ML Metrics
+              </div>
+              <div class="metrics-pills-row">
+                <span class="metric-kpi-pill">R² Score: <span>~0.95</span></span>
+                <span class="metric-kpi-pill">Records: <span>145,366</span></span>
+                <span class="metric-kpi-pill">Model: <span>XGBoost Regressor</span></span>
+                <span class="metric-kpi-pill">Evaluation: <span>MSE & R²</span></span>
+              </div>
+            </div>
+
+            <!-- Key Contributions -->
+            <div class="project-contributions">
+              <div class="contributions-title">
+                <i class="fa-solid fa-list-check"></i> Key Contributions
+              </div>
+              <ul class="contributions-list">
+                <li>Performed extensive time series data preprocessing and feature engineering.</li>
+                <li>Extracted date, seasonal, and temporal lag features to optimize forecast accuracy.</li>
+                <li>Developed an XGBoost regression model achieving high predictive power (R² ~ 0.95).</li>
+                <li>Evaluated model performance using R² Score and Mean Squared Error (MSE).</li>
+                <li>Deployed predictive solution through Flask API and interactive Streamlit UI.</li>
+              </ul>
+            </div>
+
+            <!-- Tech Tags -->
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">XGBoost</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">MLflow</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="project-footer-actions">
+              <button class="btn btn-primary btn-sm view-project-details" data-repo-url="https://github.com/Ahmedelsaee/Energy-Consumption">
+                <i class="fa-solid fa-circle-info"></i> View Details
+              </button>
+              <a href="https://github.com/Ahmedelsaee/Energy-Consumption" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm project-repo-link" title="View Energy Consumption Forecasting on GitHub">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       8. TRAINING & CERTIFICATIONS SECTION
+       ═════════════════════════════════════════════ -->
+  <section class="section training-section" id="training" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-badge"><i class="fa-solid fa-certificate"></i> Specialized Training</span>
+        <h2 class="section-title">Training Programs & <span class="gradient-text">Courses</span></h2>
+        <p class="section-subtitle">Structured professional training programs and bootcamps completed in reverse chronological order.</p>
+      </div>
+
+      <div class="training-grid">
+
+        <!-- Program 1: Digitera -->
+        <div class="training-card fade-up">
+          <div class="training-header">
+            <div class="training-icon">
+              <i class="fa-solid fa-laptop-file"></i>
+            </div>
+            <span class="training-date">September 2026</span>
+          </div>
+          <h3 class="training-title">Business Track (Data Analysis)</h3>
+          <div class="training-org"><i class="fa-solid fa-building"></i> Digitera Program Trainee</div>
+          <ul class="training-bullets">
+            <li>Completed an intensive 8-day Data Analytics bootcamp covering data preparation and Databricks.</li>
+            <li>Practiced advanced Power BI techniques, including dynamic DAX measures and data modeling.</li>
+            <li>Explored AI-powered automation techniques for modern data analysts.</li>
+            <li>Developed stakeholder storytelling skills to communicate analytical findings effectively.</li>
+          </ul>
+        </div>
+
+        <!-- Program 2: DEPI -->
+        <div class="training-card fade-up">
+          <div class="training-header">
+            <div class="training-icon">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <span class="training-date">June 2025 – Dec 2025</span>
+          </div>
+          <h3 class="training-title">Data Science & Machine Learning Trainee</h3>
+          <div class="training-org"><i class="fa-solid fa-landmark"></i> Digital Egypt Pioneers Initiative (DEPI)</div>
+          <ul class="training-bullets">
+            <li>Applied machine learning models using Python to real-world datasets across industries.</li>
+            <li>Practiced data preprocessing, feature engineering, and exploratory visualization.</li>
+            <li>Developed practical knowledge of machine learning workflows and analytical techniques.</li>
+          </ul>
+        </div>
+
+        <!-- Program 3: Udemy -->
+        <div class="training-card fade-up">
+          <div class="training-header">
+            <div class="training-icon">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <span class="training-date">September 2023</span>
+          </div>
+          <h3 class="training-title">Python Machine Learning: From Beginner to Pro</h3>
+          <div class="training-org"><i class="fa-solid fa-graduation-cap"></i> Udemy</div>
+          <ul class="training-bullets">
+            <li>Built supervised and unsupervised machine learning models using Scikit-learn.</li>
+            <li>Covered the full machine learning workflow, from data preprocessing to model evaluation.</li>
+          </ul>
+        </div>
+
+        <!-- Program 4: Mahara-Tech -->
+        <div class="training-card fade-up">
+          <div class="training-header">
+            <div class="training-icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <span class="training-date">August 2023</span>
+          </div>
+          <h3 class="training-title">Python Programming Basics</h3>
+          <div class="training-org"><i class="fa-solid fa-chalkboard-user"></i> Mahara-Tech</div>
+          <ul class="training-bullets">
+            <li>Studied Python programming fundamentals and computational thinking.</li>
+            <li>Covered data types, control flow, functions, and core data structures.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       9. PROFESSIONAL SERVICES SECTION
+       ═════════════════════════════════════════════ -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-badge"><i class="fa-solid fa-handshake"></i> Value Proposition</span>
+        <h2 class="section-title">Professional <span class="gradient-text">Services</span></h2>
+        <p class="section-subtitle">High-impact analytical capabilities tailored to help businesses make confident, data-driven decisions.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Service 1 -->
+        <div class="service-card fade-up">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-broom"></i>
+          </div>
+          <h3 class="service-title">Data Cleaning & Preparation</h3>
+          <p class="service-desc">
+            Preparing datasets for accurate analysis by identifying and handling missing values, removing inconsistencies, detecting errors, and ensuring data quality across relational sources.
+          </p>
+          <div class="service-deliverables">
+            <div class="deliverables-title">Deliverables:</div>
+            <ul class="deliverables-list">
+              <li><i class="fa-solid fa-check"></i> Power Query data transformation</li>
+              <li><i class="fa-solid fa-check"></i> Missing value & outlier handling</li>
+              <li><i class="fa-solid fa-check"></i> Cross-table validation & schema standardization</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card fade-up">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3 class="service-title">Data Analysis & Business Insights</h3>
+          <p class="service-desc">
+            Analyzing datasets to uncover patterns, trends, and relationships, translating complex analytical findings into meaningful business insights and data-driven recommendations.
+          </p>
+          <div class="service-deliverables">
+            <div class="deliverables-title">Deliverables:</div>
+            <ul class="deliverables-list">
+              <li><i class="fa-solid fa-check"></i> Exploratory Data Analysis (EDA)</li>
+              <li><i class="fa-solid fa-check"></i> KPI definition & variance tracking</li>
+              <li><i class="fa-solid fa-check"></i> Executive summaries & recommendations</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card fade-up">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-chart-pie"></i>
+          </div>
+          <h3 class="service-title">Data Visualization & Dashboard Development</h3>
+          <p class="service-desc">
+            Creating interactive dashboards and compelling visual reports using Power BI and Excel to monitor KPIs, drill into operational details, and communicate business performance clearly.
+          </p>
+          <div class="service-deliverables">
+            <div class="deliverables-title">Deliverables:</div>
+            <ul class="deliverables-list">
+              <li><i class="fa-solid fa-check"></i> Multi-page Power BI dashboards</li>
+              <li><i class="fa-solid fa-check"></i> Dynamic DAX measures & Date tables</li>
+              <li><i class="fa-solid fa-check"></i> Interactive Excel Power Pivot & Slicers</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card fade-up">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <h3 class="service-title">Machine Learning & Predictive Analytics</h3>
+          <p class="service-desc">
+            Building predictive models using Python and machine learning algorithms to identify trends, forecast outcomes, evaluate risks, and support data-driven decision-making.
+          </p>
+          <div class="service-deliverables">
+            <div class="deliverables-title">Deliverables:</div>
+            <ul class="deliverables-list">
+              <li><i class="fa-solid fa-check"></i> Classification & regression modeling</li>
+              <li><i class="fa-solid fa-check"></i> Feature engineering & model validation</li>
+              <li><i class="fa-solid fa-check"></i> Interactive Streamlit & Flask prototypes</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       10. CAREER OBJECTIVE SECTION
+       ═════════════════════════════════════════════ -->
+  <section class="section objective-section" id="objective" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="career-objective-wrap fade-up">
+        <div class="objective-banner">
+          <div class="objective-quote-icon">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+          <h2 class="section-title" style="margin-bottom: 1.5rem;">Career <span class="gradient-text">Objective</span></h2>
+          <blockquote class="objective-text">
+            "My goal is to grow as a Data Analyst and Business Intelligence professional, leveraging Python, SQL, Excel, and Power BI to transform complex datasets into meaningful business insights. I aim to contribute to data-driven organizations by developing reliable analytical solutions, uncovering opportunities for improvement, and supporting smarter strategic decisions while continuously expanding my technical and analytical expertise."
+          </blockquote>
+          <div class="objective-footer-badge">
+            <i class="fa-solid fa-compass"></i> Committed to Continuous Learning & Business Impact
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       11. CONTACT SECTION
+       ═════════════════════════════════════════════ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-badge"><i class="fa-solid fa-paper-plane"></i> Get in Touch</span>
+        <h2 class="section-title">Let's Connect & <span class="gradient-text">Collaborate</span></h2>
+        <p class="section-subtitle">Interested in discussing a Junior Data Analyst role, dashboard project, or freelance analytics opportunity? Feel free to reach out directly!</p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Contact Info Cards -->
+        <div class="contact-info-cards fade-up">
+          
+          <a href="tel:+201026378471" class="contact-card" title="Call Ahmed Elsaeed">
+            <div class="contact-icon-box">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <div class="contact-card-title">Phone Number</div>
+              <div class="contact-card-value">+20 102 637 8471</div>
+            </div>
+          </a>
+
+          <a href="https://wa.me/201026378471" target="_blank" rel="noopener noreferrer" class="contact-card" title="Direct WhatsApp Chat">
+            <div class="contact-icon-box" style="background: rgba(16, 185, 129, 0.15); color: #10b981;">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div>
+              <div class="contact-card-title">WhatsApp Chat</div>
+              <div class="contact-card-value">+20 102 637 8471 (Instant Message)</div>
+            </div>
+          </a>
+
+          <a href="mailto:aelsaeed043@gmail.com" class="contact-card" title="Send Email">
+            <div class="contact-icon-box">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <div class="contact-card-title">Email Address</div>
+              <div class="contact-card-value">aelsaeed043@gmail.com</div>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/ahmed-elsaeed-ai" target="_blank" rel="noopener noreferrer" class="contact-card" title="Open LinkedIn Profile">
+            <div class="contact-icon-box">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <div>
+              <div class="contact-card-title">LinkedIn Profile</div>
+              <div class="contact-card-value">linkedin.com/in/ahmed-elsaeed-ai</div>
+            </div>
+          </a>
+
+          <a href="https://github.com/Ahmedelsaee" target="_blank" rel="noopener noreferrer" class="contact-card" title="Open GitHub Profile">
+            <div class="contact-icon-box">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div>
+              <div class="contact-card-title">GitHub Profile</div>
+              <div class="contact-card-value">github.com/Ahmedelsaee</div>
+            </div>
+          </a>
+
+          <div class="contact-card" style="cursor: default;">
+            <div class="contact-icon-box">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <div class="contact-card-title">Location</div>
+              <div class="contact-card-value">Egypt (Available for Remote & On-site)</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contact Form Panel -->
+        <div class="contact-form-panel fade-up">
+          <form id="contact-form" novalidate>
+            <div id="form-status-alert" class="form-status-alert" role="alert"></div>
+
+            <div class="form-group">
+              <label for="user_name" class="form-label">Full Name *</label>
+              <input type="text" id="user_name" name="name" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+            </div>
+
+            <div class="form-group">
+              <label for="user_email" class="form-label">Email Address *</label>
+              <input type="email" id="user_email" name="email" class="form-control" placeholder="e.g. sarah@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="user_subject" class="form-label">Subject</label>
+              <input type="text" id="user_subject" name="subject" class="form-control" placeholder="e.g. Junior Data Analyst Position / Project Discussion">
+            </div>
+
+            <div class="form-group">
+              <label for="user_message" class="form-label">Message *</label>
+              <textarea id="user_message" name="message" class="form-control" placeholder="Describe your project, team requirements, or analytics question..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <small style="display: block; text-align: center; color: var(--text-muted); font-size: 0.75rem; margin-top: 0.8rem;">
+              Direct email link will automatically prepare your inquiry.
+            </small>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       12. FOOTER
+       ═════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-title">Ahmed Elsaeed</div>
+          <div class="footer-brand-subtitle">Junior Data Analyst • Turning Raw Data into Actionable Business Insights</div>
+        </div>
+
+        <div class="hero-socials">
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/ahmed-elsaeed-ai" target="_blank" rel="noopener noreferrer" class="btn-icon" title="LinkedIn Profile" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/Ahmedelsaee" target="_blank" rel="noopener noreferrer" class="btn-icon" title="GitHub Profile" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://wa.me/201026378471" target="_blank" rel="noopener noreferrer" class="btn-icon" title="WhatsApp Chat" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="mailto:aelsaeed043@gmail.com" class="btn-icon" title="Email" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+201026378471" class="btn-icon" title="Phone" aria-label="Phone">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Ahmed Elsaeed. All rights reserved. Built with HTML5, CSS3 & Vanilla JavaScript.
+        </div>
+        <div>
+          Designed for high-impact Data Analytics & Business Intelligence presentations.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       BACK TO TOP BUTTON
+       ═════════════════════════════════════════════ -->
+  <a href="#home" id="back-to-top" class="back-to-top-btn" aria-label="Back to Top" title="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       INTERACTIVE PROJECT DETAILS MODAL
+       ═════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-window">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal dialog">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <span id="modal-category" class="project-category-badge badge-powerbi" style="position: static; display: inline-block; margin-bottom: 1rem;">
+        Category
+      </span>
+
+      <h3 id="modal-title" class="project-title" style="font-size: 1.5rem; margin-bottom: 0.8rem;">
+        Project Title
+      </h3>
+
+      <p id="modal-desc" class="project-desc" style="font-size: 0.98rem; margin-bottom: 1.5rem;">
+        Project description goes here.
+      </p>
+
+      <div class="project-metrics-box" style="margin-bottom: 1.5rem;">
+        <div class="metrics-box-title">
+          <i class="fa-solid fa-chart-column"></i> Key Business Metrics
+        </div>
+        <div id="modal-metrics" class="metrics-pills-row"></div>
+      </div>
+
+      <div class="project-contributions" style="margin-bottom: 1.5rem;">
+        <div class="contributions-title">
+          <i class="fa-solid fa-list-check"></i> Key Contributions & Architecture
+        </div>
+        <ul id="modal-contributions" class="contributions-list"></ul>
+      </div>
+
+      <div style="margin-bottom: 1.5rem;">
+        <div class="contributions-title" style="margin-bottom: 0.6rem;">
+          <i class="fa-solid fa-code"></i> Technologies Used
+        </div>
+        <div id="modal-tech" class="project-tech-tags" style="padding-top: 0; border: none; margin-bottom: 0;"></div>
+      </div>
+
+      <div style="display: flex; gap: 1rem; margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--border-subtle);">
+        <a id="modal-repo-btn" href="https://github.com/Ahmedelsaee" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="flex: 1;">
+          <i class="fa-brands fa-github"></i> View GitHub Repository
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm" onclick="document.getElementById('project-modal').classList.remove('active'); document.body.style.overflow = '';" style="flex: 1;">
+          <i class="fa-solid fa-envelope"></i> Discuss This Project
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═════════════════════════════════════════════════════════════════════
+       RESUME PREVIEW & PRINT MODAL (Official CV: Ahmed Elsaeed Mahmoud)
+       ═════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="resume-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="resume-modal-window">
+      <button class="modal-close-btn" id="resume-modal-close-btn" aria-label="Close resume preview">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="resume-sheet">
+        <!-- Resume Header -->
+        <div class="resume-sheet-header">
+          <h1 class="resume-sheet-name">Ahmed Elsaeed Mahmoud</h1>
+          <h2 class="resume-sheet-title">Data Analyst</h2>
+          <div class="resume-sheet-contact">
+            <a href="mailto:aelsaeed043@gmail.com">aelsaeed043@gmail.com</a>
+            <span>|</span>
+            <a href="tel:+201026378471">+20 102 637 8471</a>
+            <span>|</span>
+            <span>Cairo, Egypt</span>
+            <span>|</span>
+            <span>Military Status: Exempted</span>
+          </div>
+          <div class="resume-sheet-links">
+            <a href="https://github.com/Ahmedelsaee" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span>|</span>
+            <a href="https://www.linkedin.com/in/ahmed-elsaeed-ai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span>|</span>
+            <a href="#home" onclick="document.getElementById('resume-modal').classList.remove('active'); document.body.style.overflow = '';">Portfolio</a>
+          </div>
+        </div>
+
+        <!-- Professional Summary -->
+        <div class="resume-sheet-section">
+          <h3 class="resume-sheet-heading">PROFESSIONAL SUMMARY</h3>
+          <hr class="resume-hr">
+          <p class="resume-sheet-text">
+            Fresh graduate Data Analyst with hands-on experience delivering end-to-end analytics projects, including Power BI and Excel dashboards and machine learning models. Skilled in Python, SQL, Power BI, DAX, and Excel for data cleaning, exploratory data analysis (EDA), KPI development, and predictive modeling with scikit-learn and XGBoost.
+          </p>
+        </div>
+
+        <!-- Projects -->
+        <div class="resume-sheet-section">
+          <h3 class="resume-sheet-heading">PROJECTS</h3>
+          <hr class="resume-hr">
+
+          <!-- Meridian Health Retail Analytics -->
+          <div class="resume-project-item">
+            <div class="resume-project-header">
+              <strong>Meridian Health Retail Analytics</strong> | 
+              <a href="https://github.com/Ahmedelsaee/Meridian-Health-Retail-Group" target="_blank" rel="noopener noreferrer" class="resume-github-link">GitHub</a>
+            </div>
+            <ul class="resume-bullets">
+              <li>Developed a 6 page Power BI dashboard using data modeling, and DAX to analyze store profitability, inventory exposure, operational efficiency, customer segments, and payment channels.</li>
+              <li>Cleaned and validated pharmacy retail datasets using Excel and Python (Pandas), preparing sales, inventory, prescription, staffing, customer, and supplier data for analysis.</li>
+              <li>Evaluated profitability across 12 stores and analyzed product category performance, discount effectiveness, and customer purchasing patterns to identify business improvement opportunities.</li>
+              <li>Assessed approximately $50M in inventory against $3M in revenue, identifying nearly $10M in inventory value at risk of expiry.</li>
+            </ul>
+            <div class="resume-tech-line">
+              <strong>Technologies:</strong> Excel, Python, Databricks, Power BI, DAX, Data Cleaning, Data Validation, Data Modeling.
+            </div>
+          </div>
+
+          <!-- E-Commerce & Marketing Analytics -->
+          <div class="resume-project-item">
+            <div class="resume-project-header">
+              <strong>E-Commerce &amp; Marketing Analytics</strong> | 
+              <a href="https://github.com/Ahmedelsaee/E-Commerce-Marketing-Analytics-Project" target="_blank" rel="noopener noreferrer" class="resume-github-link">GitHub</a>
+            </div>
+            <ul class="resume-bullets">
+              <li>Explored e-commerce and marketing performance in an interactive 5 page Power BI dashboard, connecting a 2,000,000-row Events fact table and a Transactions fact table with Customers, Products, Campaigns, and Calendar dimension tables.</li>
+              <li>Cleaned and validated 5 raw datasets using Python (Pandas), handling missing values, inconsistent text formats, refunds, and non-campaign records, and excluding the 10.1% of transactions missing revenue data from financial metrics.</li>
+              <li>Tracked core metrics including $8.37M net revenue, 100K orders, $86.22 average order value, 64K active customers, 26.41% conversion rate, and 3.03% refund rate across countries, product categories, and acquisition channels.</li>
+              <li>Authored interactive reports comparing results by campaign, channel, objective, target segment, device, traffic source, loyalty tier, and age group; identified the top 10 products and brands by net revenue.</li>
+              <li>Delivered insights into the purchase funnel, campaign performance, and customer behavior, including a 58.7% drop-off after add to cart.</li>
+            </ul>
+            <div class="resume-tech-line">
+              <strong>Technologies:</strong> Python, Pandas, Data Cleaning, Data Validation, SQL Server, Power BI, Power Query, DAX, Data Modeling, Data Visualization.
+            </div>
+          </div>
+
+          <!-- E-Commerce Sales Analysis -->
+          <div class="resume-project-item">
+            <div class="resume-project-header">
+              <strong>E-Commerce Sales Analysis</strong> | 
+              <a href="https://github.com/Ahmedelsaee/E-Commerce-Sales-Analytics-Dataset" target="_blank" rel="noopener noreferrer" class="resume-github-link">GitHub</a>
+            </div>
+            <ul class="resume-bullets">
+              <li>Created a comprehensive E-Commerce Analytics suite using Power BI, connecting a relational data model of Orders, Order Items, Returns, Customers, and Products across 138K orders and 25K customers.</li>
+              <li>Quantified key business metrics including $177M Net Sales, $76M Profit, 43% Profit Margin, 776K Units Sold, and 24.70% YoY Sales Growth across multiple regions and currencies..</li>
+              <li>Designed 6 interactive dashboards covering Sales &amp; Revenue, Customer Segmentation &amp; Loyalty, Product &amp; Brand Performance, Financial Profitability, Marketing Channel ROI, and Logistics &amp; Delivery Performance.</li>
+              <li>Delivered actionable insights on delivery performance (63% on-time rate), marketing channel effectiveness (Organic Search as top performer), and return patterns, supporting data-driven operational and strategic decisions.</li>
+            </ul>
+            <div class="resume-tech-line">
+              <strong>Technologies:</strong> Excel, Power Pivot, Pivot Tables, Pivot Charts, Slicers, Advanced Formulas
+            </div>
+          </div>
+
+          <!-- Diabetes Prediction & AI Health Guidance System -->
+          <div class="resume-project-item">
+            <div class="resume-project-header">
+              <strong>Diabetes Prediction &amp; AI Health Guidance System (Graduation Project)</strong> | 
+              <a href="https://github.com/Ahmedelsaee/Sugapredict-Graduation-Project-" target="_blank" rel="noopener noreferrer" class="resume-github-link">GitHub</a>
+            </div>
+            <ul class="resume-bullets">
+              <li>Implemented an end-to-end machine learning system to predict diabetes risk from 183,000 medical and lifestyle records, achieving 99% accuracy.</li>
+              <li>Optimized data quality and predictive performance through data transformation, feature selection, and hyperparameter tuning; deployed the model via Flask API and Streamlit.</li>
+              <li>Integrated an LLM-based health assistant using Mistral 7B to provide personalized guidance and answer user questions based on prediction results.</li>
+              <li>Developed prompt-engineering strategies for context-aware responses to diabetes-related questions.</li>
+            </ul>
+            <div class="resume-tech-line">
+              <strong>Technologies:</strong> Python, Pandas, NumPy, scikit-learn, Random Forest, Flask, Streamlit, Mistral 7B
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="resume-sheet-section">
+          <h3 class="resume-sheet-heading">EDUCATION</h3>
+          <hr class="resume-hr">
+          <div class="resume-entry-header">
+            <strong>• B.Sc. in Computer Science — Misr Higher Institute for Commerce & Computers</strong>
+          </div>
+          <div class="resume-entry-sub">
+            • Graduated: May 2025 | Grade: 85.08% (Excellent)
+          </div>
+        </div>
+
+        <!-- Courses & Training -->
+        <div class="resume-sheet-section">
+          <h3 class="resume-sheet-heading">COURSES & TRAINING</h3>
+          <hr class="resume-hr">
+          
+          <div class="resume-training-item">
+            <div class="resume-training-header">
+              <strong>Business Track (Data Analysis) — Digitera Program Trainee | Sep 2026</strong>
+            </div>
+            <ul class="resume-sub-bullets">
+              <li>– Completed a eight-day data analytics bootcamp covering data preparation and Databricks.</li>
+              <li>– Practiced advanced Power BI with DAX, AI automation for analysts, and stakeholder storytelling.</li>
+            </ul>
+          </div>
+
+          <div class="resume-training-item">
+            <div class="resume-training-header">
+              <strong>Digital Egypt Pioneers Initiative (DEPI) — Data Science & Machine Learning Trainee | Jun 2025 – Dec 2025</strong>
+            </div>
+            <ul class="resume-sub-bullets">
+              <li>– Applied machine learning models in Python to real-world datasets.</li>
+              <li>– Practiced data preprocessing, feature engineering, and data visualization.</li>
+            </ul>
+          </div>
+
+          <div class="resume-training-item">
+            <div class="resume-training-header">
+              <strong>Python Machine Learning: From Beginner to Pro — Udemy | Sep 2023</strong>
+            </div>
+            <ul class="resume-sub-bullets">
+              <li>– Built supervised and unsupervised machine learning models with scikit-learn, from preprocessing through evaluation.</li>
+            </ul>
+          </div>
+
+          <div class="resume-training-item">
+            <div class="resume-training-header">
+              <strong>Python Programming Basics — Mahara-Tech | Aug 2023</strong>
+            </div>
+            <ul class="resume-sub-bullets">
+              <li>– Studied Python fundamentals, including data types, control flow, functions, and core data structures.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="resume-sheet-section" style="margin-bottom: 0;">
+          <h3 class="resume-sheet-heading">TECHNICAL SKILLS</h3>
+          <hr class="resume-hr">
+          <div class="resume-skill-line">
+            <strong>BI &amp; Reporting:</strong> Power BI (Advanced), DAX (Advanced), Power Query (Advanced), Excel (Advanced).
+          </div>
+          <div class="resume-skill-line">
+            <strong>Data &amp; Programming:</strong> SQL (Intermediate), Python (Intermediate), Pandas, NumPy, Matplotlib, Seaborn.
+          </div>
+          <div class="resume-skill-line">
+            <strong>Machine Learning:</strong> scikit-learn (Intermediate), XGBoost (Intermediate).
+          </div>
+          <div class="resume-skill-line">
+            <strong>Deployment &amp; Tools:</strong> Streamlit (Basic), Flask (Basic), Databricks (Basic), GitHub.
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons Bar -->
+      <div class="resume-actions-bar">
+        <button id="print-resume-btn" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-print"></i> Print / Save as PDF
+        </button>
+        <a href="https://wa.me/201026378471" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="color: var(--accent-emerald); border-color: rgba(16, 185, 129, 0.4);">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="#contact" id="resume-contact-btn" class="btn btn-secondary btn-sm">
+          <i class="fa-solid fa-paper-plane"></i> Contact Ahmed
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
